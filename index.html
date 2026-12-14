@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FTU ESP111 — Unit 8: Logistics and Supply Chains | Flashcards, Gap-Fills & Short-Answer</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .perspective-1000 { perspective: 1000px; }
+    .preserve-3d { transform-style: preserve-3d; transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+    .backface-hidden { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .rotate-y-180 { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen antialiased">
+  <div class="max-w-4xl mx-auto px-4 py-6 sm:py-8">
+    <!-- Header -->
+    <header class="mb-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-red-50 text-red-700 text-xs font-semibold border border-red-200 mb-2">
+            <span>FTU Business Studies · ESP111</span>
+            <span>•</span>
+            <span>Unit 8: Logistics</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+            Logistics &amp; Supply Chains Exam Prep
+          </h1>
+          <p class="text-sm text-slate-600 mt-1">
+            Active-recall flashcards, no-word-bank gap-fills &amp; 4–6 sentence short answers based on Unit 8 slides.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 bg-white px-4 py-2.5 rounded-xl border border-slate-200 shadow-sm self-start sm:self-auto">
+          <div class="text-center">
+            <div id="stat-mastered" class="text-lg font-bold text-emerald-600">0</div>
+            <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Mastered</div>
+          </div>
+          <div class="h-7 w-px bg-slate-200"></div>
+          <div class="text-center">
+            <div id="stat-total" class="text-lg font-bold text-slate-800">0</div>
+            <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Terms</div>
+          </div>
+          <div class="h-7 w-px bg-slate-200"></div>
+          <div class="text-center">
+            <div id="stat-quiz-score" class="text-lg font-bold text-indigo-600">0%</div>
+            <div class="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Gap-Fill</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="mt-5 flex flex-wrap gap-2 border-b border-slate-200 pb-3" role="tablist">
+        <button type="button" data-tab="flashcards" class="tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-slate-900 text-white">
+          Flashcards
+        </button>
+        <button type="button" data-tab="gapfills" class="tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">
+          Gap-Fills (No Word Bank)
+        </button>
+        <button type="button" data-tab="shortanswer" class="tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">
+          Short-Answer Questions
+        </button>
+        <button type="button" data-tab="glossary" class="tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">
+          Key Terms List
+        </button>
+      </nav>
+    </header>
+
+    <!-- FLASHCARDS VIEW -->
+    <section id="view-flashcards" class="space-y-4">
+      <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="fc-topic-filter" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Topic</label>
+          <select id="fc-topic-filter" class="text-sm rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Topics</option>
+          </select>
+          <button type="button" id="fc-unmastered-toggle" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors">
+            Unmastered Only: Off
+          </button>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="fc-direction-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 transition-colors">
+            Front: Definition → Back: Term
+          </button>
+          <button type="button" id="fc-shuffle-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors">
+            Shuffle
+          </button>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between text-xs font-medium text-slate-500 px-1">
+        <span id="fc-counter">Card 1 of 1</span>
+        <span>Click card or press <kbd class="px-1.5 py-0.5 bg-slate-200 text-slate-700 rounded">Space</kbd> to flip</span>
+      </div>
+
+      <div class="perspective-1000">
+        <div id="fc-card" tabindex="0" role="button" aria-label="Flip flashcard" class="preserve-3d relative w-full min-h-[280px] sm:min-h-[310px] cursor-pointer focus:outline-none">
+          <div class="backface-hidden absolute inset-0 bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8 flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2">
+              <span id="fc-front-topic" class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-semibold">Topic</span>
+              <span id="fc-front-status" class="px-2.5 py-1 rounded-md text-xs font-semibold"></span>
+            </div>
+            <div class="my-auto py-4 text-center">
+              <div id="fc-front-label" class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Definition / Clue</div>
+              <p id="fc-front-text" class="text-lg sm:text-xl font-semibold text-slate-800 leading-relaxed"></p>
+            </div>
+            <div class="text-center text-xs text-slate-400">Tap to reveal answer</div>
+          </div>
+
+          <div class="backface-hidden rotate-y-180 absolute inset-0 bg-slate-900 text-white rounded-2xl border border-slate-800 shadow-md p-6 sm:p-8 flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2">
+              <span id="fc-back-topic" class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-xs font-semibold">Topic</span>
+              <span class="text-xs text-slate-400">Answer</span>
+            </div>
+            <div class="my-auto py-3 text-center space-y-3">
+              <div id="fc-back-main" class="text-2xl sm:text-3xl font-bold text-amber-300 tracking-tight"></div>
+              <p id="fc-back-sub" class="text-sm text-slate-300 leading-relaxed max-w-xl mx-auto"></p>
+              <div id="fc-back-example" class="text-xs text-slate-400 italic max-w-xl mx-auto"></div>
+            </div>
+            <div class="text-center text-xs text-slate-400">Vietnamese: <span id="fc-back-vi" class="text-slate-200 font-medium"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="fc-empty" class="hidden bg-white rounded-2xl border border-slate-200 p-8 text-center">
+        <p class="text-base font-semibold text-slate-800">All cards in this topic are marked Mastered!</p>
+        <p class="text-sm text-slate-500 mt-1">Turn off "Unmastered Only" or switch to another topic to keep practicing.</p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+        <div class="flex items-center gap-2">
+          <button type="button" id="fc-prev-btn" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+            ← Prev
+          </button>
+          <button type="button" id="fc-next-btn" class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-100 transition-colors">
+            Next →
+          </button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="fc-mark-review" class="px-4 py-2.5 rounded-xl bg-amber-50 border border-amber-300 text-sm font-semibold text-amber-800 hover:bg-amber-100 transition-colors">
+            Need Review
+          </button>
+          <button type="button" id="fc-mark-mastered" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-sm font-semibold text-white hover:bg-emerald-700 transition-colors">
+            Got It ✓
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAP-FILLS VIEW -->
+    <section id="view-gapfills" class="hidden space-y-4">
+      <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="gf-topic-filter" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Set</label>
+          <select id="gf-topic-filter" class="text-sm rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Questions (30)</option>
+            <option value="exam15">Exam Simulation (15 Random)</option>
+          </select>
+          <button type="button" id="gf-reset-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors">
+            Restart Set
+          </button>
+        </div>
+        <div class="text-xs font-semibold text-slate-600">
+          Score: <span id="gf-correct-count" class="text-emerald-600">0</span> correct • <span id="gf-wrong-count" class="text-rose-600">0</span> wrong
+        </div>
+      </div>
+
+      <div id="gf-card" class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8 space-y-5">
+        <div class="flex items-center justify-between gap-2">
+          <span id="gf-topic-badge" class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 text-xs font-semibold">Topic</span>
+          <span id="gf-progress" class="text-xs font-medium text-slate-500">Question 1 of 30</span>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Type the missing term (no word bank)</p>
+          <p id="gf-sentence" class="text-lg sm:text-xl font-medium text-slate-900 leading-relaxed"></p>
+        </div>
+
+        <form id="gf-form" class="flex flex-col sm:flex-row gap-2.5">
+          <input
+            id="gf-input"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Type exact key term..."
+            class="flex-1 rounded-xl border border-slate-300 px-4 py-3 text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+          />
+          <button type="submit" id="gf-submit-btn" class="px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors">
+            Check Answer
+          </button>
+          <button type="button" id="gf-hint-btn" class="px-4 py-3 rounded-xl bg-slate-100 text-slate-700 text-sm font-semibold hover:bg-slate-200 transition-colors">
+            Hint
+          </button>
+        </form>
+
+        <div id="gf-hint-box" class="hidden text-xs font-mono bg-amber-50 text-amber-800 border border-amber-200 rounded-lg px-3.5 py-2"></div>
+
+        <div id="gf-feedback" class="hidden rounded-xl p-4 text-sm space-y-1"></div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+          <button type="button" id="gf-prev-btn" class="px-4 py-2 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40">
+            ← Previous
+          </button>
+          <button type="button" id="gf-next-btn" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700">
+            Next Question →
+          </button>
+        </div>
+      </div>
+
+      <div id="gf-summary" class="hidden bg-white rounded-2xl border border-slate-200 shadow-md p-8 text-center space-y-4">
+        <h2 class="text-xl font-bold text-slate-900">Gap-Fill Set Completed!</h2>
+        <p id="gf-summary-text" class="text-sm text-slate-600"></p>
+        <div class="flex justify-center gap-3">
+          <button type="button" id="gf-retry-wrong-btn" class="hidden px-4 py-2.5 rounded-xl bg-amber-500 text-white text-sm font-semibold hover:bg-amber-600">
+            Retry Wrong Answers
+          </button>
+          <button type="button" id="gf-restart-btn" class="px-4 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800">
+            Practice Again
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHORT-ANSWER QUESTIONS VIEW -->
+    <section id="view-shortanswer" class="hidden space-y-4">
+      <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="sa-topic-filter" class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Filter</label>
+          <select id="sa-topic-filter" class="text-sm rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="all">All Questions (12)</option>
+            <option value="stopcheck">Stop &amp; Check Only (8)</option>
+          </select>
+        </div>
+        <div class="text-xs font-semibold text-slate-600">
+          Practiced: <span id="sa-practiced-count" class="text-emerald-600">0</span> / <span id="sa-total-count">12</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span id="sa-topic-badge" class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 text-xs font-semibold">Topic</span>
+            <span id="sa-source-badge" class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">Stop &amp; Check</span>
+          </div>
+          <span id="sa-progress" class="text-xs font-medium text-slate-500">Question 1 of 12</span>
+        </div>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">FTU Short-Answer Prompt (Target: 4–6 sentences)</p>
+          <h2 id="sa-question" class="text-lg sm:text-xl font-bold text-slate-900 leading-snug"></h2>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex items-center justify-between text-xs text-slate-500">
+            <span>Draft your own 4–6 sentence answer first:</span>
+            <span id="sa-length-counter" class="font-semibold text-slate-700">0 sentences • 0 words</span>
+          </div>
+          <textarea
+            id="sa-textarea"
+            rows="6"
+            placeholder="Write a well-structured 4–6 sentence paragraph using exact Unit 8 terminology and an example where helpful..."
+            class="w-full rounded-xl border border-slate-300 p-4 text-sm sm:text-base text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 leading-relaxed"
+          ></textarea>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button type="button" id="sa-submit-btn" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition-colors">
+            Check &amp; Get Feedback
+          </button>
+          <button type="button" id="sa-show-model-btn" class="px-4 py-2.5 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 text-sm font-semibold hover:bg-indigo-100 transition-colors">
+            Show Model Answer (4–6 sentences)
+          </button>
+          <button type="button" id="sa-clear-btn" class="px-4 py-2.5 rounded-xl bg-white text-slate-600 border border-slate-300 text-sm font-semibold hover:bg-slate-100 transition-colors">
+            Clear Draft
+          </button>
+        </div>
+
+        <div id="sa-feedback" class="hidden rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-3 text-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-bold text-slate-900">Self-Check &amp; Revision Feedback</span>
+            <span id="sa-score-badge" class="px-2.5 py-1 rounded-md text-xs font-bold"></span>
+          </div>
+          <p id="sa-length-feedback" class="text-slate-700"></p>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Key Concepts Coverage</p>
+            <div id="sa-concepts-list" class="flex flex-wrap gap-2"></div>
+          </div>
+          <p id="sa-revision-tip" class="text-xs text-slate-600 bg-white border border-slate-200 rounded-lg p-3 leading-relaxed"></p>
+        </div>
+
+        <div id="sa-model-box" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 p-4 sm:p-5 space-y-2 text-sm">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-bold text-emerald-900">Model Answer (FTU 4–6 Sentence Format)</span>
+            <span id="sa-model-meta" class="text-xs font-medium text-emerald-700"></span>
+          </div>
+          <p id="sa-model-text" class="text-emerald-950 leading-relaxed"></p>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+          <button type="button" id="sa-prev-btn" class="px-4 py-2 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-40">
+            ← Previous Question
+          </button>
+          <button type="button" id="sa-next-btn" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 disabled:opacity-40">
+            Next Question →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GLOSSARY VIEW -->
+    <section id="view-glossary" class="hidden space-y-4">
+      <div class="bg-white p-3.5 rounded-xl border border-slate-200 shadow-sm flex flex-wrap items-center justify-between gap-3">
+        <input
+          id="gl-search"
+          type="text"
+          placeholder="Search term, English definition, or Vietnamese..."
+          class="flex-1 min-w-[220px] rounded-lg border border-slate-300 px-3.5 py-2 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+        <select id="gl-topic-filter" class="text-sm rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+          <option value="all">All Topics</option>
+        </select>
+      </div>
+      <div id="gl-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+  </div>
+
+  <script>
+    const TERMS = [
+      // Topic 1: Logistics Basics (Part 1 + Vocab 1)
+      { id: 1, term: "logistics", topic: "Logistics Basics", def: "The branch of supply chain management in charge of planning, implementing, and controlling the forward and reverse flow and storage of goods, services, and information to meet customer requirements.", vi: "hậu cần / logistics", example: "Good logistics lets Shopee deliver in 24 hours." },
+      { id: 2, term: "materials", topic: "Logistics Basics", def: "Things (raw materials, parts, packaging) that an organisation moves or uses to make its products.", vi: "nguyên vật liệu", example: "Steel and tyres are materials for a car plant." },
+      { id: 3, term: "procurement", topic: "Logistics Basics", def: "Finding and buying goods, raw materials, or services from outside suppliers.", vi: "mua sắm / thu mua", example: "Procurement negotiates the price of cotton." },
+      { id: 4, term: "warehouse", topic: "Logistics Basics", def: "A building used to receive, sort, and store goods before they are sold or shipped.", vi: "kho hàng", example: "Parcels wait in the warehouse until picked." },
+      { id: 5, term: "inventory", topic: "Logistics Basics", def: "The stock of raw materials, work-in-progress, and finished goods that a business holds.", vi: "hàng tồn kho", example: "Low inventory can cause stockouts." },
+      { id: 6, term: "order fulfilment", topic: "Logistics Basics", def: "All steps from receiving a customer order to picking, packing, shipping, and delivering it.", vi: "thực hiện đơn hàng", example: "Fast order fulfilment wins repeat customers." },
+      { id: 7, term: "freight", topic: "Logistics Basics", def: "Goods moved in bulk by truck, ship, plane, or train; also the fee charged for moving them.", vi: "hàng vận chuyển / cước vận tải", example: "Air freight is fast but expensive." },
+      { id: 8, term: "lead time", topic: "Logistics Basics", def: "The time elapsed between placing an order and receiving the goods or service.", vi: "thời gian chờ hàng", example: "The supplier's lead time is 3 days." },
+      { id: 9, term: "the 7 Rs", topic: "Logistics Basics", def: "What good logistics delivers every order: Right product, Right quantity, Right condition, Right place, Right time, Right customer, and Right cost.", vi: "7 chữ R trong logistics", example: "Logistics quality means getting all 7 Rs right at the same time, order after order." },
+
+      // Topic 2: Supply Chain & 1PL-4PL (Part 2 + Vocab 2)
+      { id: 10, term: "supply chain", topic: "Supply Chain & 1PL–4PL", def: "The whole network of organisations, activities, information, and resources involved in moving a product or service from the first supplier to the final customer.", vi: "chuỗi cung ứng", example: "Every product has its own supply chain." },
+      { id: 11, term: "supply chain management (SCM)", topic: "Supply Chain & 1PL–4PL", def: "Strategic, long-term management of the entire network—sourcing, conversion, logistics, partner coordination, and the three flows of products, information, and money.", vi: "quản trị chuỗi cung ứng", example: "If SCM is the game plan for a football match, logistics is the on-field action." },
+      { id: 12, term: "supplier", topic: "Supply Chain & 1PL–4PL", def: "A company that provides raw materials, parts, or services to another business.", vi: "nhà cung cấp", example: "We switched supplier to cut lead time." },
+      { id: 13, term: "manufacturer", topic: "Supply Chain & 1PL–4PL", def: "A company that transforms raw materials or parts into finished goods.", vi: "nhà sản xuất", example: "The manufacturer ships to distributors." },
+      { id: 14, term: "distributor / wholesaler", topic: "Supply Chain & 1PL–4PL", def: "An intermediary business that buys goods in bulk from manufacturers and resells them to retailers.", vi: "nhà phân phối / bán buôn", example: "Wholesalers supply small shops." },
+      { id: 15, term: "retailer", topic: "Supply Chain & 1PL–4PL", def: "A business that sells goods directly to end consumers in physical shops or online.", vi: "nhà bán lẻ", example: "The retailer restocks every week." },
+      { id: 16, term: "end customer", topic: "Supply Chain & 1PL–4PL", def: "The final user or buyer who consumes the finished product or service.", vi: "khách hàng cuối", example: "The end customer pays the delivery fee." },
+      { id: 17, term: "1PL (first-party logistics)", topic: "Supply Chain & 1PL–4PL", def: "The shipper itself owns and runs its own trucks and warehouses without outsourcing.", vi: "logistics bên thứ nhất (tự vận hành)", example: "A factory with its own delivery fleet operates as 1PL." },
+      { id: 18, term: "2PL (second-party logistics)", topic: "Supply Chain & 1PL–4PL", def: "An asset-based carrier providing a single service, usually transport or storage, using its own vehicles, vessels, or planes.", vi: "logistics bên thứ hai (nhà vận tải có tài sản)", example: "A shipping line, airline, or trucking company is a 2PL." },
+      { id: 19, term: "third-party logistics (3PL)", topic: "Supply Chain & 1PL–4PL", def: "A firm hired under contract to manage warehousing, transport, and value-added services (packing, labelling) for a client.", vi: "dịch vụ logistics bên thứ ba", example: "We outsource delivery to a 3PL such as GHN, GHTK, or Viettel Post." },
+      { id: 20, term: "fourth-party logistics (4PL)", topic: "Supply Chain & 1PL–4PL", def: "A lead logistics provider or integrator that designs and manages a client's entire logistics network, coordinating multiple 3PLs, technology, and data.", vi: "nhà cung cấp logistics tích hợp / chủ đạo", example: "A 4PL runs the end-to-end logistics network of a multinational." },
+      { id: 21, term: "freight forwarder", topic: "Supply Chain & 1PL–4PL", def: "A specialist company that arranges international shipping, cargo space, and customs paperwork for exporters and importers.", vi: "công ty giao nhận vận tải", example: "The forwarder booked space on the vessel." },
+
+      // Topic 3: Flows & Returns (Part 3 + Vocab 3)
+      { id: 22, term: "inbound logistics", topic: "Flows & Returns", def: "Moving and storing raw materials, parts, and supplies INTO a business from its suppliers.", vi: "logistics đầu vào", example: "Inbound logistics keeps the assembly line supplied." },
+      { id: 23, term: "outbound logistics", topic: "Flows & Returns", def: "Picking, packing, shipping, and delivering finished goods OUT from the business to distributors, retailers, or customers.", vi: "logistics đầu ra", example: "Outbound logistics includes packing and shipping." },
+      { id: 24, term: "reverse logistics", topic: "Flows & Returns", def: "Moving goods backwards from the customer to the seller for return, refund, repair, refurbishment, recycling, or disposal.", vi: "logistics ngược", example: "Reverse logistics is costly for fashion e-commerce." },
+      { id: 25, term: "last mile", topic: "Flows & Returns", def: "The final leg of delivery from a local hub or warehouse to the customer's doorstep.", vi: "chặng giao hàng cuối", example: "The last mile is the costliest leg." },
+      { id: 26, term: "line-haul", topic: "Flows & Returns", def: "Long-distance transportation of consolidated freight between cities, hubs, ports, or airports by truck, plane, or ship.", vi: "vận chuyển đường dài giữa các trung tâm", example: "After sorting at the hub, parcels travel by line-haul truck between Hà Nội and HCMC." },
+      { id: 27, term: "refund", topic: "Flows & Returns", def: "Money given back to a customer for returned or unsatisfactory goods.", vi: "hoàn tiền", example: "She asked for a refund within 7 days." },
+      { id: 28, term: "restock", topic: "Flows & Returns", def: "To put inspected, unopened, or sellable returned goods back into inventory for resale.", vi: "nhập lại kho", example: "Unopened items are restocked at once." },
+      { id: 29, term: "refurbish", topic: "Flows & Returns", def: "To repair, clean, and test used or returned goods so they can be resold (often at a discount).", vi: "tân trang", example: "Refurbished laptops sell at a discount." },
+      { id: 30, term: "dispose of", topic: "Flows & Returns", def: "To throw away or safely destroy returned or expired goods that cannot be reused or recycled.", vi: "thanh lý / tiêu hủy", example: "Expired food must be disposed of." },
+
+      // Topic 4: Push, Pull & Lean (Part 4 + Vocab 4A & 4B)
+      { id: 31, term: "forecast", topic: "Push, Pull & Lean", def: "An estimate of future customer demand used to plan purchasing and production in advance; also the act of estimating it.", vi: "dự báo", example: "Production is based on the sales forecast." },
+      { id: 32, term: "demand", topic: "Push, Pull & Lean", def: "The quantity of a product or service that customers are willing and able to buy.", vi: "nhu cầu", example: "Demand doubles during Tết." },
+      { id: 33, term: "push strategy", topic: "Push, Pull & Lean", def: "Producing goods from demand forecasts and stocking them through the supply chain before customer orders arrive ('We'll make it, and hope they come').", vi: "chiến lược đẩy", example: "P&G uses a push strategy for detergent." },
+      { id: 34, term: "pull strategy", topic: "Push, Pull & Lean", def: "Producing or moving goods only when an actual order or demand arrives from the end customer ('They come, and then we'll make it').", vi: "chiến lược kéo", example: "Made-to-order suits a pull strategy." },
+      { id: 35, term: "make-to-stock (MTS)", topic: "Push, Pull & Lean", def: "A push approach where firms produce standardised goods for inventory ahead of time and sell directly from stock.", vi: "sản xuất để dự trữ", example: "Toothpaste is make-to-stock." },
+      { id: 36, term: "make-to-order (MTO)", topic: "Push, Pull & Lean", def: "A pull approach where production starts only after receiving a specific customer order.", vi: "sản xuất theo đơn hàng", example: "Custom furniture is make-to-order." },
+      { id: 37, term: "stockout", topic: "Push, Pull & Lean", def: "Running out of an item in inventory when customers want to buy it, causing lost sales.", vi: "hết hàng", example: "A stockout during 11.11 means lost sales." },
+      { id: 38, term: "decoupling point (CODP)", topic: "Push, Pull & Lean", def: "The Customer Order Decoupling Point where forecast-driven (push) activity ends and order-driven (pull) activity begins.", vi: "điểm tách biệt đẩy – kéo", example: "The decoupling point for phở is final assembly." },
+      { id: 39, term: "safety stock", topic: "Push, Pull & Lean", def: "Extra buffer inventory held to protect against demand spikes or supplier delivery uncertainty.", vi: "tồn kho an toàn", example: "Safety stock covers late deliveries." },
+      { id: 40, term: "reorder point", topic: "Push, Pull & Lean", def: "The stock level at which a new replenishment order is triggered (daily use × lead time + safety stock).", vi: "điểm đặt hàng lại", example: "At the reorder point, send the Kanban card." },
+      { id: 41, term: "Just-in-Time (JIT)", topic: "Push, Pull & Lean", def: "A pull system pioneered by Toyota in which nothing is bought, moved, or produced until it is actually needed.", vi: "sản xuất đúng lúc", example: "JIT cuts storage cost." },
+      { id: 42, term: "Kanban", topic: "Push, Pull & Lean", def: "Japanese for 'visual card' or 'signboard': a visual pull signal system that triggers replenishment when stock runs low.", vi: "thẻ / bảng Kanban", example: "An empty bin releases a Kanban card." },
+      { id: 43, term: "MRP", topic: "Push, Pull & Lean", def: "Material Requirements Planning: a push planning system that schedules production and purchases from expected demand and planned lead times.", vi: "hoạch định nhu cầu vật tư", example: "MRP is a push system." },
+      { id: 44, term: "lean production", topic: "Push, Pull & Lean", def: "A customer-centric methodology that eliminates waste (muda) and non-value-adding activities to raise productivity.", vi: "sản xuất tinh gọn", example: "Toyota pioneered lean production." },
+      { id: 45, term: "batch production", topic: "Push, Pull & Lean", def: "Making goods in groups (lots) together rather than one by one or in a continuous flow.", vi: "sản xuất theo lô", example: "Batch production lowers unit cost." },
+      { id: 46, term: "economies of scale", topic: "Push, Pull & Lean", def: "Achieving a lower production or logistics cost per unit as total output volume grows.", vi: "lợi thế kinh tế nhờ quy mô", example: "Mass production gains economies of scale." },
+
+      // Topic 5: Trends, KPIs & Vietnam (Part 5 + Vocab 5)
+      { id: 47, term: "resilience", topic: "Trends, KPIs & Vietnam", def: "The ability of a supply chain to keep operating, absorb shocks, and recover quickly after a disruption.", vi: "khả năng chống chịu", example: "Resilience matters more after COVID-19." },
+      { id: 48, term: "nearshoring", topic: "Trends, KPIs & Vietnam", def: "Moving production or sourcing closer to the end market (often alongside dual sourcing or 'China+1') to cut risk and lead time.", vi: "chuyển sản xuất về gần thị trường", example: "Nearshoring shortens lead times." },
+      { id: 49, term: "visibility", topic: "Trends, KPIs & Vietnam", def: "The ability to track where goods, shipments, and inventory are across the chain and what is coming next.", vi: "khả năng theo dõi toàn hành trình", example: "Visibility beyond tier-1 suppliers is limited." },
+      { id: 50, term: "tariff", topic: "Trends, KPIs & Vietnam", def: "A government tax imposed on imported goods that can change landed costs overnight.", vi: "thuế quan", example: "New tariffs raised the landed cost." },
+      { id: 51, term: "chokepoint", topic: "Trends, KPIs & Vietnam", def: "A narrow passage on a global trade route (such as the Red Sea) where disruption causes huge delays.", vi: "điểm nghẽn hàng hải", example: "The Red Sea is a maritime chokepoint." },
+      { id: 52, term: "multimodal transport", topic: "Trends, KPIs & Vietnam", def: "Moving goods using two or more transport modes (such as ship, rail, and truck) under a single contract.", vi: "vận tải đa phương thức", example: "Multimodal transport links ship, rail and truck." },
+      { id: 53, term: "KPI", topic: "Trends, KPIs & Vietnam", def: "Key Performance Indicator: a quantitative measure of how well a logistics process performs (e.g., OTIF, order accuracy, inventory turnover).", vi: "chỉ số hiệu suất chính", example: "OTIF is a core logistics KPI." },
+      { id: 54, term: "green logistics", topic: "Trends, KPIs & Vietnam", def: "Logistics practices that cut CO2 emissions and waste via electric fleets, mode shift, lighter packaging, and fuller loads.", vi: "logistics xanh", example: "Electric motorbikes support green logistics." },
+      { id: 55, term: "OTIF (On-Time In-Full)", topic: "Trends, KPIs & Vietnam", def: "A core delivery-reliability KPI measuring the share of orders delivered both on schedule and in the complete quantity ordered.", vi: "giao đúng hạn và đủ số lượng", example: "OTIF equals orders on time and complete divided by total orders." },
+      { id: 56, term: "LPI (Logistics Performance Index)", topic: "Trends, KPIs & Vietnam", def: "World Bank benchmark measuring a country's logistics performance across customs, infrastructure, shipments, competence, tracking, and timeliness.", vi: "Chỉ số Hiệu quả Logistics", example: "Vietnam ranked 43rd globally in the 2023 World Bank LPI (score 3.3)." }
+    ];
+
+    const GAP_FILLS = [
+      { topic: "Logistics Basics", sentence: "Good ________ lets e-commerce platforms like Shopee deliver parcels within 24 hours.", answers: ["logistics"] },
+      { topic: "Logistics Basics", sentence: "Steel, rubber, and cotton are raw ________ needed to manufacture finished goods.", answers: ["materials", "raw materials"] },
+      { topic: "Logistics Basics", sentence: "The ________ team negotiates prices and selects outside suppliers for cotton and parts.", answers: ["procurement"] },
+      { topic: "Logistics Basics", sentence: "Sorted parcels wait inside the ________ until pickers retrieve them for packing.", answers: ["warehouse", "fulfilment centre", "fulfillment center"] },
+      { topic: "Logistics Basics", sentence: "Holding too little ________ can cause stockouts and lost sales when demand spikes.", answers: ["inventory", "stock"] },
+      { topic: "Logistics Basics", sentence: "All steps from receiving a customer order to picking, packing, and delivering it are called order ________.", answers: ["fulfilment", "fulfillment"] },
+      { topic: "Logistics Basics", sentence: "Air ________ is much faster than sea shipping, though it costs significantly more.", answers: ["freight"] },
+      { topic: "Logistics Basics", sentence: "The supplier's ________ is three days—the total wait from placing an order to receiving it.", answers: ["lead time"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "Every product moves through a ________ ________, from the first raw-material supplier to the final customer.", answers: ["supply chain"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "We switched to a local ________ to cut delivery delays and shorten our lead time.", answers: ["supplier"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "A ________ buys goods in bulk from manufacturers and resells them to smaller retail shops.", answers: ["wholesaler", "distributor"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "Many Vietnamese e-commerce sellers outsource warehousing and parcel delivery to a ________ such as GHN or Viettel Post.", answers: ["3PL", "third-party logistics", "third-party logistics provider"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "A ________ acts as a lead logistics integrator, designing a multinational's whole network and coordinating multiple 3PLs.", answers: ["4PL", "fourth-party logistics", "lead logistics provider"] },
+      { topic: "Supply Chain & 1PL–4PL", sentence: "The ________ ________ booked container space on the vessel and handled export customs paperwork.", answers: ["freight forwarder", "forwarder"] },
+      { topic: "Flows & Returns", sentence: "________ logistics moves and stores raw materials into a factory from its suppliers.", answers: ["Inbound", "inbound"] },
+      { topic: "Flows & Returns", sentence: "________ logistics handles picking, packing, and shipping finished shirts from the factory to customers.", answers: ["Outbound", "outbound"] },
+      { topic: "Flows & Returns", sentence: "Handling product returns, repairs, and refunds flows backwards through ________ logistics.", answers: ["reverse"] },
+      { topic: "Flows & Returns", sentence: "Delivering a parcel from the local sorting hub to the customer's doorstep—the ________ ________—is often the costliest leg.", answers: ["last mile"] },
+      { topic: "Flows & Returns", sentence: "Unopened returned items in good condition are ________ back into inventory for resale.", answers: ["restocked", "restock"] },
+      { topic: "Flows & Returns", sentence: "Returned laptops that are repaired, cleaned, and tested are sold as ________ goods at a discount.", answers: ["refurbished"] },
+      { topic: "Push, Pull & Lean", sentence: "Under a ________ strategy, firms produce from demand forecasts and hold stock before orders arrive.", answers: ["push"] },
+      { topic: "Push, Pull & Lean", sentence: "Custom furniture and tailored áo dài follow a ________ strategy, starting work only after an order arrives.", answers: ["pull"] },
+      { topic: "Push, Pull & Lean", sentence: "Toothpaste and UHT milk are ________-________-________ (MTS) items stocked on supermarket shelves.", answers: ["make-to-stock", "make to stock"] },
+      { topic: "Push, Pull & Lean", sentence: "Running out of an item during an 11.11 flash sale causes a ________ and lost revenue.", answers: ["stockout"] },
+      { topic: "Push, Pull & Lean", sentence: "The customer order ________ ________ marks the exact stage where forecast-driven push ends and order-driven pull begins.", answers: ["decoupling point"] },
+      { topic: "Push, Pull & Lean", sentence: "Firms hold extra ________ ________ as a buffer to protect against late supplier deliveries.", answers: ["safety stock"] },
+      { topic: "Push, Pull & Lean", sentence: "When stock falls to the ________ ________, a Kanban card is sent upstream to trigger replenishment.", answers: ["reorder point"] },
+      { topic: "Push, Pull & Lean", sentence: "________-________-________ (JIT) is a lean pull system where parts arrive only when needed on the line.", answers: ["Just-in-Time", "Just in Time"] },
+      { topic: "Trends, KPIs & Vietnam", sentence: "After COVID-19 and Red Sea disruptions, firms invest in ________ so their chains can recover from shocks.", answers: ["resilience"] },
+      { topic: "Trends, KPIs & Vietnam", sentence: "Moving factories closer to end markets—known as ________—cuts lead times and geopolitical risk.", answers: ["nearshoring"] }
+    ];
+
+    const SHORT_ANSWERS = [
+      {
+        id: "sa1",
+        isStopCheck: true,
+        source: "Stop & Check 1 · Q1",
+        topic: "Logistics Basics",
+        question: "Why does the definition of logistics mention 'forward AND reverse' flows? Give one example of each.",
+        concepts: [
+          { label: "Does not end at delivery", keywords: ["end", "after", "receives", "return", "both"] },
+          { label: "Forward flow + example", keywords: ["forward", "warehouse", "customer", "buyer", "ship", "deliver"] },
+          { label: "Reverse flow + example", keywords: ["reverse", "return", "collect", "inspect", "restock", "dispose", "refund"] },
+          { label: "Both need planning & control", keywords: ["plan", "transport", "storage", "information", "control"] }
+        ],
+        model: "Logistics does not end when the customer receives the product, because goods also move backwards for returns, repairs, or recycling. A forward flow moves finished goods from the business to the buyer, such as a seller shipping a dress from its fulfilment warehouse to a shopper's doorstep. A reverse flow occurs when the customer returns that dress because of a wrong size or defect, forcing the seller to collect, inspect, and restock, refurbish, or dispose of it. Both directions require careful planning, transportation, storage, and tracking information to control costs and maintain service quality."
+      },
+      {
+        id: "sa2",
+        isStopCheck: true,
+        source: "Stop & Check 1 · Q2",
+        topic: "Logistics Basics",
+        question: "A textile exporter says: 'Logistics is just trucking.' Use the definition to show what is missing.",
+        concepts: [
+          { label: "Trucking = only transport", keywords: ["only", "transportation", "transport", "part"] },
+          { label: "Storage & inventory", keywords: ["storage", "warehousing", "inventory"] },
+          { label: "Info, customs & packaging", keywords: ["information", "tracking", "customs", "packaging", "order fulfilment"] },
+          { label: "Plan–implement–control & 7 Rs", keywords: ["plan", "control", "7 rs", "right"] }
+        ],
+        model: "Trucking is only transportation, which is just one part of logistics. A complete definition also includes warehousing and inventory management, protective packaging and labelling, order fulfilment, and the information and customs documentation that travel alongside the cargo. Moreover, logistics covers the full management cycle of planning, implementing, and controlling both forward and reverse flows. For a textile exporter, all of these elements must work together so the buyer receives the right goods at the right time, place, condition, and cost (the 7 Rs)."
+      },
+      {
+        id: "sa3",
+        isStopCheck: true,
+        source: "Stop & Check 2 · Q1",
+        topic: "Supply Chain & 1PL–4PL",
+        question: "Deciding which country to buy coffee beans (raw materials) from: is this a logistics or a supply chain management decision? Why?",
+        concepts: [
+          { label: "SCM decision", keywords: ["supply chain management", "scm"] },
+          { label: "Strategic & network design", keywords: ["strategic", "long-term", "network", "design", "sourcing"] },
+          { label: "Partner selection", keywords: ["partner", "supplier", "select"] },
+          { label: "Logistics comes afterwards", keywords: ["logistics", "after", "transport", "store", "track", "operational"] }
+        ],
+        model: "Deciding which country to source coffee beans from is a supply chain management (SCM) decision rather than a logistics decision. SCM is strategic and broader, focusing on designing the overall supply network, choosing sourcing countries, and selecting long-term partners. Once that strategic sourcing choice is made, logistics handles the operational execution that follows. Specifically, logistics plans and controls how the beans are transported, stored at the right humidity, cleared through customs, and tracked to the roaster."
+      },
+      {
+        id: "sa4",
+        isStopCheck: true,
+        source: "Stop & Check 2 · Q2",
+        topic: "Supply Chain & 1PL–4PL",
+        question: "A Hà Nội online shop signs a 12-month contract with GHN, then plans each day's pick-up routes. Which part is SCM, which is logistics?",
+        concepts: [
+          { label: "Contract with GHN = SCM", keywords: ["ghn", "contract", "partner", "scm", "supply chain management"] },
+          { label: "Daily routes = Logistics", keywords: ["daily", "route", "pick-up", "pickup", "handover", "logistics"] },
+          { label: "Strategic vs operational", keywords: ["strategic", "operational", "execution"] },
+          { label: "SCM shapes logistics", keywords: ["shape", "guide", "above", "framework", "3pl"] }
+        ],
+        model: "Selecting GHN as a 3PL partner and negotiating a 12-month contract is a supply chain management (SCM) decision because it involves strategic partner selection and long-term relationship management. By contrast, planning each day's pick-up routes, parcel handovers, and tracking updates is logistics, which deals with day-to-day operational execution. In practice, logistics is a subset sitting inside SCM. Therefore, the shop's daily logistics routines are directly shaped by the service terms and network structure agreed at the SCM level."
+      },
+      {
+        id: "sa5",
+        isStopCheck: true,
+        source: "Stop & Check 3 · Q1",
+        topic: "Flows & Returns",
+        question: "Differentiate inbound and outbound logistics using a Vietnamese garment factory as your example.",
+        concepts: [
+          { label: "Direction relative to firm", keywords: ["direction", "into", "out", "supplier", "customer"] },
+          { label: "Inbound example (fabric/port)", keywords: ["inbound", "fabric", "thread", "button", "hai phong", "hải phòng", "supplier"] },
+          { label: "Outbound example (shirts/buyer)", keywords: ["outbound", "shirt", "finished", "pack", "distribution", "buyer", "customer"] },
+          { label: "Distinct purpose/challenges", keywords: ["production", "deliver", "delay", "last mile", "cost"] }
+        ],
+        model: "The main difference between inbound and outbound logistics is the direction of flow relative to the business. For a Vietnamese garment factory, inbound logistics brings raw materials—such as imported fabric, thread, and buttons through Hải Phòng port—into the plant and stores them so production runs smoothly. Outbound logistics moves finished shirts out of the factory through picking, packing, and shipping to overseas buyers' distribution centres or retail stores. While inbound focuses on avoiding supplier delays and keeping materials ready, outbound focuses on on-time, in-full delivery to customers."
+      },
+      {
+        id: "sa6",
+        isStopCheck: true,
+        source: "Stop & Check 3 · Q2",
+        topic: "Flows & Returns",
+        question: "You return shoes bought on Shopee because the size is wrong. Which type of logistics do you trigger, and why is it harder for the seller than the original delivery?",
+        concepts: [
+          { label: "Reverse logistics", keywords: ["reverse"] },
+          { label: "Unpredictable volume/timing", keywords: ["unpredictable", "volume", "timing"] },
+          { label: "Extra inspection & grading", keywords: ["inspect", "grade", "collect", "restock", "refurbish", "recycle", "dispose"] },
+          { label: "Cost with no revenue / fraud", keywords: ["revenue", "cost", "fraud"] }
+        ],
+        model: "Returning shoes to a Shopee seller triggers reverse logistics because goods flow backwards from the customer to the business. Reverse logistics is much harder to manage than outbound delivery because return volumes and timing are unpredictable. Every returned pair must be collected, inspected, and graded before the seller decides whether to restock, refurbish, recycle, or dispose of it. Furthermore, the seller bears extra handling and shipping costs with no new sales revenue and must also guard against return fraud."
+      },
+      {
+        id: "sa7",
+        isStopCheck: true,
+        source: "Stop & Check 4 · Q1",
+        topic: "Push, Pull & Lean",
+        question: "Zara is often called a 'pull' retailer. Using the data, explain why 'quick-response hybrid' is more accurate and how it beats a traditional push brand.",
+        concepts: [
+          { label: "15–25% pre-season push", keywords: ["15-25", "15–25", "before", "base", "push", "45-60"] },
+          { label: "40–50% in-season pull", keywords: ["40-50", "40–50", "in-season", "store data", "pull", "20%"] },
+          { label: "2–3 weeks lead time", keywords: ["2-3", "2–3", "week", "trend", "month"] },
+          { label: "Less unsold stock & markdowns", keywords: ["unsold", "markdown", "waste", "stock"] }
+        ],
+        model: "Calling Zara a pure pull retailer is inaccurate because it actually operates a quick-response hybrid model. Zara commits only 15–25% of a season's line before the season starts (compared with 45–60% for traditional push brands), pushing a small base of standard items. It then designs and manufactures 40–50% of items in-season (versus at most 20% in the industry) based on real-time store sales data. This hybrid approach moves new trends to stores in just 2–3 weeks instead of months while keeping unsold stock and price markdowns low."
+      },
+      {
+        id: "sa8",
+        isStopCheck: true,
+        source: "Stop & Check 4 · Q2",
+        topic: "Push, Pull & Lean",
+        question: "A bubble-tea shop cooks tapioca pearls each morning from yesterday's sales but brews each drink only when ordered. Identify the push and pull parts and the benefit.",
+        concepts: [
+          { label: "Push: cooking pearls", keywords: ["push", "pearl", "forecast", "morning", "yesterday"] },
+          { label: "Pull: brewing drink", keywords: ["pull", "brew", "order", "make-to-order"] },
+          { label: "Decoupling point at assembly", keywords: ["decoupling", "assembly"] },
+          { label: "Fast service & low waste", keywords: ["fast", "waste", "cheap", "left over", "leftover"] }
+        ],
+        model: "In this bubble-tea shop, cooking tapioca pearls each morning based on yesterday's sales is the push stage, as it relies on a demand forecast. Brewing and assembling each drink only when a customer orders is the pull stage, driven by actual customer demand. This places the customer order decoupling point right at final drink assembly. As a result, the shop delivers fast, customised service while minimising waste, since only inexpensive pearls—not finished drinks—can be left over."
+      },
+      {
+        id: "sa9",
+        isStopCheck: false,
+        source: "Part 1 & 5 · Synthesis",
+        topic: "Trends, KPIs & Vietnam",
+        question: "Why are Vietnam's logistics costs as a share of GDP (~16–16.5%) higher than the world average (11.6%), and what targets or investments aim to cut them by 2035?",
+        concepts: [
+          { label: "Road-heavy & weak links", keywords: ["road", "rail", "port", "connected", "multimodal"] },
+          { label: "Skills, digital & capacity gaps", keywords: ["skill", "digital", "warehouse", "cold chain", "last-mile"] },
+          { label: "Major infrastructure projects", keywords: ["long thành", "long thanh", "cần giờ", "can gio", "cái mép", "cai mep"] },
+          { label: "2035 targets (12–15% GDP, LPI, outsourcing)", keywords: ["12-15", "12–15", "2035", "top 40", "70-80", "4pl"] }
+        ],
+        model: "Vietnam's logistics costs remain around 16–16.5% of GDP—above the 11.6% global average—primarily due to heavy reliance on road freight and incomplete links between road, rail, ports, and airports. High costs are also driven by a shortage of trained staff, uneven digital adoption among small firms, and capacity gaps in cold chains and rural last-mile delivery. To address this, Vietnam is investing in major hubs such as Long Thành International Airport, Cần Giờ transshipment port, and Cái Mép–Thị Vải gateway upgrades. Under the national 2035 strategy, Vietnam targets lowering logistics costs to 12–15% of GDP, reaching the LPI Top 40, and raising outsourcing to 70–80%."
+      },
+      {
+        id: "sa10",
+        isStopCheck: false,
+        source: "Part 2 · Synthesis",
+        topic: "Supply Chain & 1PL–4PL",
+        question: "Distinguish 1PL, 2PL, 3PL, and 4PL logistics providers, and explain why firms outsource logistics to 3PLs or 4PLs.",
+        concepts: [
+          { label: "1PL: in-house fleet", keywords: ["1pl", "own", "first", "shipper"] },
+          { label: "2PL: single-service carrier", keywords: ["2pl", "carrier", "single", "airline", "shipping line"] },
+          { label: "3PL vs 4PL", keywords: ["3pl", "4pl", "contract", "integrator", "coordinate", "network"] },
+          { label: "Outsourcing benefits", keywords: ["core business", "technology", "flexible", "network", "cost"] }
+        ],
+        model: "Logistics providers range from 1PL to 4PL depending on how much work is outsourced. A 1PL is the shipper itself operating its own trucks and warehouses, whereas a 2PL is an asset-based carrier providing a single service such as ocean shipping or trucking. A 3PL manages integrated warehousing, transport, and packing under contract (such as GHN or Viettel Post), while a 4PL acts as a lead integrator designing the client's whole network and coordinating multiple 3PLs and data. Companies outsource to 3PLs and 4PLs so they can focus on their core business, access wider networks and technology, and scale capacity flexibly."
+      },
+      {
+        id: "sa11",
+        isStopCheck: false,
+        source: "Part 4 · Synthesis",
+        topic: "Push, Pull & Lean",
+        question: "Compare Just-in-Time (JIT) and Material Requirements Planning (MRP), and explain why modern firms combine JIT with Just-in-Case buffers.",
+        concepts: [
+          { label: "JIT: pull, reacts to consumption", keywords: ["jit", "just-in-time", "pull", "consumption", "kanban", "minimise", "minimises"] },
+          { label: "MRP: push, plans from forecasts", keywords: ["mrp", "push", "forecast", "estimate", "safety stock"] },
+          { label: "JIT vulnerabilities / shocks", keywords: ["buffer", "covid", "red sea", "earthquake", "delay", "tariff", "shock"] },
+          { label: "Hybrid JIT + Just-in-Case", keywords: ["hybrid", "just-in-case", "resilience", "dual", "nearshoring"] }
+        ],
+        model: "Just-in-Time (JIT) is a pull system pioneered by Toyota that reacts to actual consumption using Kanban signals, minimising inventory and storage costs. By contrast, Material Requirements Planning (MRP) is a push system that schedules purchases and production ahead of time from demand forecasts, relying on safety stock to prevent shortages. While pure JIT maximises efficiency, shocks such as the 2011 Tōhoku earthquake, COVID-19, Red Sea rerouting, and sudden tariffs exposed how vulnerable single-source, zero-buffer lines are. Consequently, modern firms adopt a hybrid approach: keeping JIT for fast-moving standard parts while holding Just-in-Case buffers, dual sourcing, and nearshoring for critical items."
+      },
+      {
+        id: "sa12",
+        isStopCheck: false,
+        source: "Part 4 · Synthesis",
+        topic: "Push, Pull & Lean",
+        question: "Explain the Customer Order Decoupling Point (CODP) across MTS, ATO, MTO, and ETO, and state the trade-off of moving it left or right.",
+        concepts: [
+          { label: "Definition of CODP", keywords: ["decoupling", "codp", "push", "pull", "forecast", "order"] },
+          { label: "MTS vs ATO vs MTO vs ETO", keywords: ["mts", "ato", "mto", "eto", "make-to-stock", "assemble-to-order", "make-to-order", "engineer-to-order"] },
+          { label: "Moving right: more stock, faster", keywords: ["right", "stock", "fast", "faster", "wait"] },
+          { label: "Moving left: less risk, longer wait", keywords: ["left", "risk", "less", "longer", "custom"] }
+        ],
+        model: "The Customer Order Decoupling Point (CODP) is the stage in the supply chain where forecast-driven (push) production stops and order-driven (pull) activity begins. Across the spectrum, Make-to-Stock (MTS) pushes through final assembly and pulls only delivery, Assemble-to-Order (ATO) decouples at assembly, Make-to-Order (MTO) decouples at part manufacturing, and Engineer-to-Order (ETO) pulls from design onward. Moving the CODP to the right increases finished inventory but gives customers faster delivery. Moving it to the left lowers unsold-stock risk and enables customisation, at the cost of a longer customer wait."
+      }
+    ];
+
+    // State
+    let masteredIds = new Set();
+    try {
+      const saved = JSON.parse(localStorage.getItem('ftu_u8_mastered') || '[]');
+      if (Array.isArray(saved)) masteredIds = new Set(saved);
+    } catch (e) {}
+
+    let fcDeck = [...TERMS];
+    let fcIndex = 0;
+    let fcFlipped = false;
+    let fcFrontIsDef = true;
+    let fcUnmasteredOnly = false;
+    let fcTopic = 'all';
+
+    // Populate topic dropdowns
+    const topics = [...new Set(TERMS.map(t => t.topic))];
+    const fcSelect = document.getElementById('fc-topic-filter');
+    const glSelect = document.getElementById('gl-topic-filter');
+    topics.forEach(tp => {
+      const o1 = document.createElement('option');
+      o1.value = tp; o1.textContent = tp;
+      fcSelect.appendChild(o1);
+      const o2 = document.createElement('option');
+      o2.value = tp; o2.textContent = tp;
+      glSelect.appendChild(o2);
+    });
+
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          const active = b.dataset.tab === target;
+          b.className = active
+            ? 'tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-slate-900 text-white'
+            : 'tab-btn px-4 py-2 rounded-lg text-sm font-semibold transition-colors bg-white text-slate-700 border border-slate-200 hover:bg-slate-100';
+        });
+        document.getElementById('view-flashcards').classList.toggle('hidden', target !== 'flashcards');
+        document.getElementById('view-gapfills').classList.toggle('hidden', target !== 'gapfills');
+        document.getElementById('view-shortanswer').classList.toggle('hidden', target !== 'shortanswer');
+        document.getElementById('view-glossary').classList.toggle('hidden', target !== 'glossary');
+        if (target === 'gapfills') document.getElementById('gf-input').focus();
+      });
+    });
+
+    function saveMastered() {
+      try { localStorage.setItem('ftu_u8_mastered', JSON.stringify([...masteredIds])); } catch (e) {}
+      updateStats();
+    }
+
+    function updateStats() {
+      document.getElementById('stat-mastered').textContent = masteredIds.size;
+      document.getElementById('stat-total').textContent = TERMS.length;
+      const attempted = gfCorrect + gfWrong;
+      const pct = attempted > 0 ? Math.round((gfCorrect / attempted) * 100) : 0;
+      document.getElementById('stat-quiz-score').textContent = `${pct}%`;
+    }
+
+    // Flashcards logic
+    function rebuildDeck() {
+      fcDeck = TERMS.filter(t => {
+        const topicOk = fcTopic === 'all' || t.topic === fcTopic;
+        const mastOk = !fcUnmasteredOnly || !masteredIds.has(t.id);
+        return topicOk && mastOk;
+      });
+      fcIndex = 0;
+      fcFlipped = false;
+      renderCard();
+    }
+
+    function renderCard() {
+      const cardEl = document.getElementById('fc-card');
+      const emptyEl = document.getElementById('fc-empty');
+      cardEl.classList.remove('rotate-y-180');
+      fcFlipped = false;
+
+      if (fcDeck.length === 0) {
+        cardEl.parentElement.classList.add('hidden');
+        emptyEl.classList.remove('hidden');
+        document.getElementById('fc-counter').textContent = '0 cards remaining';
+        return;
+      }
+      cardEl.parentElement.classList.remove('hidden');
+      emptyEl.classList.add('hidden');
+
+      const item = fcDeck[fcIndex];
+      const isMastered = masteredIds.has(item.id);
+      document.getElementById('fc-counter').textContent = `Card ${fcIndex + 1} of ${fcDeck.length}`;
+      document.getElementById('fc-front-topic').textContent = item.topic;
+      document.getElementById('fc-back-topic').textContent = item.topic;
+
+      const statusEl = document.getElementById('fc-front-status');
+      if (isMastered) {
+        statusEl.textContent = 'Mastered ✓';
+        statusEl.className = 'px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200';
+      } else {
+        statusEl.textContent = 'Learning';
+        statusEl.className = 'px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200';
+      }
+
+      if (fcFrontIsDef) {
+        document.getElementById('fc-front-label').textContent = 'Definition / Clue';
+        document.getElementById('fc-front-text').textContent = item.def;
+        document.getElementById('fc-back-main').textContent = item.term;
+        document.getElementById('fc-back-sub').textContent = '';
+      } else {
+        document.getElementById('fc-front-label').textContent = 'Key Term';
+        document.getElementById('fc-front-text').textContent = item.term;
+        document.getElementById('fc-back-main').textContent = item.term;
+        document.getElementById('fc-back-sub').textContent = item.def;
+      }
+      document.getElementById('fc-back-example').textContent = `Example: "${item.example}"`;
+      document.getElementById('fc-back-vi').textContent = item.vi;
+    }
+
+    function flipCard() {
+      if (fcDeck.length === 0) return;
+      fcFlipped = !fcFlipped;
+      document.getElementById('fc-card').classList.toggle('rotate-y-180', fcFlipped);
+    }
+
+    document.getElementById('fc-card').addEventListener('click', flipCard);
+    document.getElementById('fc-card').addEventListener('keydown', (e) => {
+      if (e.code === 'Space' || e.code === 'Enter') {
+        e.preventDefault();
+        flipCard();
+      }
+    });
+
+    document.getElementById('fc-prev-btn').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex - 1 + fcDeck.length) % fcDeck.length;
+      renderCard();
+    });
+
+    document.getElementById('fc-next-btn').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderCard();
+    });
+
+    document.getElementById('fc-mark-mastered').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      masteredIds.add(fcDeck[fcIndex].id);
+      saveMastered();
+      if (fcUnmasteredOnly) {
+        rebuildDeck();
+      } else {
+        fcIndex = (fcIndex + 1) % fcDeck.length;
+        renderCard();
+      }
+    });
+
+    document.getElementById('fc-mark-review').addEventListener('click', () => {
+      if (fcDeck.length === 0) return;
+      masteredIds.delete(fcDeck[fcIndex].id);
+      saveMastered();
+      fcIndex = (fcIndex + 1) % fcDeck.length;
+      renderCard();
+    });
+
+    fcSelect.addEventListener('change', (e) => {
+      fcTopic = e.target.value;
+      rebuildDeck();
+    });
+
+    document.getElementById('fc-unmastered-toggle').addEventListener('click', (e) => {
+      fcUnmasteredOnly = !fcUnmasteredOnly;
+      e.target.textContent = `Unmastered Only: ${fcUnmasteredOnly ? 'On' : 'Off'}`;
+      e.target.className = fcUnmasteredOnly
+        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold border border-emerald-300 bg-emerald-50 text-emerald-800 transition-colors'
+        : 'px-3 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 transition-colors';
+      rebuildDeck();
+    });
+
+    document.getElementById('fc-direction-btn').addEventListener('click', (e) => {
+      fcFrontIsDef = !fcFrontIsDef;
+      e.target.textContent = fcFrontIsDef ? 'Front: Definition → Back: Term' : 'Front: Term → Back: Definition';
+      renderCard();
+    });
+
+    document.getElementById('fc-shuffle-btn').addEventListener('click', () => {
+      for (let i = fcDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [fcDeck[i], fcDeck[j]] = [fcDeck[j], fcDeck[i]];
+      }
+      fcIndex = 0;
+      renderCard();
+    });
+
+    // Gap-Fills logic
+    let gfPool = [...GAP_FILLS];
+    let gfIndex = 0;
+    let gfCorrect = 0;
+    let gfWrong = 0;
+    let gfWrongItems = [];
+    let gfCheckedCurrent = false;
+
+    function normalize(str) {
+      return str.toLowerCase().trim().replace(/\s+/g, ' ').replace(/[.,!?;:'"()]/g, '');
+    }
+
+    function startGapFillSet(mode) {
+      let pool = [...GAP_FILLS];
+      if (mode === 'exam15') {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+        pool = pool.slice(0, 15);
+      }
+      gfPool = pool;
+      gfIndex = 0;
+      gfCorrect = 0;
+      gfWrong = 0;
+      gfWrongItems = [];
+      gfCheckedCurrent = false;
+      document.getElementById('gf-card').classList.remove('hidden');
+      document.getElementById('gf-summary').classList.add('hidden');
+      renderGapFill();
+      updateStats();
+    }
+
+    function renderGapFill() {
+      const q = gfPool[gfIndex];
+      gfCheckedCurrent = false;
+      document.getElementById('gf-topic-badge').textContent = q.topic;
+      document.getElementById('gf-progress').textContent = `Question ${gfIndex + 1} of ${gfPool.length}`;
+      document.getElementById('gf-sentence').textContent = q.sentence;
+      document.getElementById('gf-correct-count').textContent = gfCorrect;
+      document.getElementById('gf-wrong-count').textContent = gfWrong;
+
+      const input = document.getElementById('gf-input');
+      input.value = '';
+      input.disabled = false;
+      input.focus();
+
+      document.getElementById('gf-hint-box').classList.add('hidden');
+      document.getElementById('gf-feedback').classList.add('hidden');
+      document.getElementById('gf-submit-btn').disabled = false;
+      document.getElementById('gf-prev-btn').disabled = gfIndex === 0;
+      document.getElementById('gf-next-btn').textContent = gfIndex === gfPool.length - 1 ? 'Finish Set →' : 'Next Question →';
+    }
+
+    document.getElementById('gf-hint-btn').addEventListener('click', () => {
+      const primary = gfPool[gfIndex].answers[0];
+      const masked = primary.split(' ').map(w => w[0] + ' ' + '_ '.repeat(Math.max(0, w.length - 1)).trim()).join('   ');
+      const box = document.getElementById('gf-hint-box');
+      box.textContent = `Hint (${primary.split(' ').length} word${primary.split(' ').length > 1 ? 's' : ''}): ${masked}`;
+      box.classList.remove('hidden');
+    });
+
+    document.getElementById('gf-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (gfCheckedCurrent) {
+        goNextGapFill();
+        return;
+      }
+      const userVal = normalize(document.getElementById('gf-input').value);
+      if (!userVal) return;
+
+      const q = gfPool[gfIndex];
+      const isRight = q.answers.some(ans => normalize(ans) === userVal);
+      gfCheckedCurrent = true;
+      document.getElementById('gf-input').disabled = true;
+      document.getElementById('gf-submit-btn').disabled = true;
+
+      const fb = document.getElementById('gf-feedback');
+      fb.classList.remove('hidden');
+      if (isRight) {
+        gfCorrect++;
+        fb.className = 'rounded-xl p-4 text-sm space-y-1 bg-emerald-50 border border-emerald-200 text-emerald-900';
+        fb.innerHTML = `<div class="font-bold">Correct! ✓</div><div>Accepted key term: <span class="font-semibold">${q.answers[0]}</span></div>`;
+      } else {
+        gfWrong++;
+        if (!gfWrongItems.includes(q)) gfWrongItems.push(q);
+        fb.className = 'rounded-xl p-4 text-sm space-y-1 bg-rose-50 border border-rose-200 text-rose-900';
+        fb.innerHTML = `<div class="font-bold">Not quite ✗</div><div>Exact key term: <span class="font-semibold underline">${q.answers[0]}</span></div>`;
+      }
+
+      document.getElementById('gf-correct-count').textContent = gfCorrect;
+      document.getElementById('gf-wrong-count').textContent = gfWrong;
+      updateStats();
+    });
+
+    function goNextGapFill() {
+      if (gfIndex < gfPool.length - 1) {
+        gfIndex++;
+        renderGapFill();
+      } else {
+        document.getElementById('gf-card').classList.add('hidden');
+        document.getElementById('gf-summary').classList.remove('hidden');
+        const total = gfCorrect + gfWrong;
+        const pct = total > 0 ? Math.round((gfCorrect / total) * 100) : 0;
+        document.getElementById('gf-summary-text').textContent = `You answered ${gfCorrect} out of ${total} checked questions correctly (${pct}%).`;
+        document.getElementById('gf-retry-wrong-btn').classList.toggle('hidden', gfWrongItems.length === 0);
+      }
+    }
+
+    document.getElementById('gf-next-btn').addEventListener('click', goNextGapFill);
+    document.getElementById('gf-prev-btn').addEventListener('click', () => {
+      if (gfIndex > 0) {
+        gfIndex--;
+        renderGapFill();
+      }
+    });
+
+    document.getElementById('gf-topic-filter').addEventListener('change', (e) => startGapFillSet(e.target.value));
+    document.getElementById('gf-reset-btn').addEventListener('click', () => startGapFillSet(document.getElementById('gf-topic-filter').value));
+    document.getElementById('gf-restart-btn').addEventListener('click', () => startGapFillSet(document.getElementById('gf-topic-filter').value));
+    document.getElementById('gf-retry-wrong-btn').addEventListener('click', () => {
+      if (gfWrongItems.length === 0) return;
+      gfPool = [...gfWrongItems];
+      gfIndex = 0;
+      gfCorrect = 0;
+      gfWrong = 0;
+      gfWrongItems = [];
+      document.getElementById('gf-card').classList.remove('hidden');
+      document.getElementById('gf-summary').classList.add('hidden');
+      renderGapFill();
+    });
+
+    // Short-Answer logic
+    let saFilter = 'all';
+    let saPool = [...SHORT_ANSWERS];
+    let saIndex = 0;
+    let saDrafts = {};
+    let saChecked = new Set();
+    try {
+      const savedSa = JSON.parse(localStorage.getItem('ftu_u8_sa_checked') || '[]');
+      if (Array.isArray(savedSa)) saChecked = new Set(savedSa);
+    } catch (e) {}
+
+    function countSentences(text) {
+      const cleaned = text.trim();
+      if (!cleaned) return 0;
+      return cleaned.split(/[.!?]+/).map(s => s.trim()).filter(Boolean).length;
+    }
+
+    function countWords(text) {
+      const cleaned = text.trim();
+      if (!cleaned) return 0;
+      return cleaned.split(/\s+/).filter(Boolean).length;
+    }
+
+    function updateSaCounter() {
+      const txt = document.getElementById('sa-textarea').value;
+      const sCount = countSentences(txt);
+      const wCount = countWords(txt);
+      document.getElementById('sa-length-counter').textContent = `${sCount} sentence${sCount === 1 ? '' : 's'} • ${wCount} word${wCount === 1 ? '' : 's'}`;
+    }
+
+    function renderShortAnswer() {
+      const item = saPool[saIndex];
+      document.getElementById('sa-topic-badge').textContent = item.topic;
+      document.getElementById('sa-source-badge').textContent = item.source;
+      document.getElementById('sa-progress').textContent = `Question ${saIndex + 1} of ${saPool.length}`;
+      document.getElementById('sa-question').textContent = item.question;
+      document.getElementById('sa-practiced-count').textContent = saChecked.size;
+      document.getElementById('sa-total-count').textContent = SHORT_ANSWERS.length;
+
+      const ta = document.getElementById('sa-textarea');
+      ta.value = saDrafts[item.id] || '';
+      updateSaCounter();
+
+      document.getElementById('sa-feedback').classList.add('hidden');
+      document.getElementById('sa-model-box').classList.add('hidden');
+      document.getElementById('sa-show-model-btn').textContent = 'Show Model Answer (4–6 sentences)';
+      document.getElementById('sa-prev-btn').disabled = saIndex === 0;
+      document.getElementById('sa-next-btn').disabled = saIndex === saPool.length - 1;
+    }
+
+    document.getElementById('sa-textarea').addEventListener('input', (e) => {
+      const item = saPool[saIndex];
+      saDrafts[item.id] = e.target.value;
+      updateSaCounter();
+    });
+
+    document.getElementById('sa-clear-btn').addEventListener('click', () => {
+      const item = saPool[saIndex];
+      saDrafts[item.id] = '';
+      document.getElementById('sa-textarea').value = '';
+      updateSaCounter();
+      document.getElementById('sa-feedback').classList.add('hidden');
+      document.getElementById('sa-model-box').classList.add('hidden');
+    });
+
+    document.getElementById('sa-submit-btn').addEventListener('click', () => {
+      const item = saPool[saIndex];
+      const raw = document.getElementById('sa-textarea').value.trim();
+      const fbEl = document.getElementById('sa-feedback');
+      const tipEl = document.getElementById('sa-revision-tip');
+
+      if (!raw) {
+        fbEl.classList.remove('hidden');
+        document.getElementById('sa-score-badge').textContent = 'Write an answer first';
+        document.getElementById('sa-score-badge').className = 'px-2.5 py-1 rounded-md text-xs font-bold bg-amber-100 text-amber-800';
+        document.getElementById('sa-length-feedback').textContent = 'Try drafting your own 4–6 sentence answer in the box above before checking feedback and the model answer.';
+        document.getElementById('sa-concepts-list').innerHTML = '';
+        tipEl.textContent = 'Tip: Start with a direct topic sentence answering the question, then add 2–3 supporting points using Unit 8 key terms and a brief example if relevant.';
+        return;
+      }
+
+      saChecked.add(item.id);
+      try { localStorage.setItem('ftu_u8_sa_checked', JSON.stringify([...saChecked])); } catch (e) {}
+      document.getElementById('sa-practiced-count').textContent = saChecked.size;
+
+      const lower = raw.toLowerCase();
+      const sCount = countSentences(raw);
+      const wCount = countWords(raw);
+
+      let matched = 0;
+      const missingLabels = [];
+      const chipsHtml = item.concepts.map(c => {
+        const hit = c.keywords.some(kw => lower.includes(kw));
+        if (hit) matched++;
+        else missingLabels.push(c.label);
+        return hit
+          ? `<span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">✓ ${c.label}</span>`
+          : `<span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-rose-50 text-rose-800 border border-rose-200">✗ Missing: ${c.label}</span>`;
+      }).join('');
+
+      document.getElementById('sa-concepts-list').innerHTML = chipsHtml;
+
+      const scoreBadge = document.getElementById('sa-score-badge');
+      scoreBadge.textContent = `${matched}/${item.concepts.length} Key Ideas`;
+      scoreBadge.className = matched === item.concepts.length
+        ? 'px-2.5 py-1 rounded-md text-xs font-bold bg-emerald-100 text-emerald-800'
+        : 'px-2.5 py-1 rounded-md text-xs font-bold bg-indigo-100 text-indigo-800';
+
+      let lenMsg = '';
+      if (sCount < 4) {
+        lenMsg = `Your answer currently has ${sCount} sentence(s) (${wCount} words) — shorter than the FTU 4–6 sentence target. Expand with explanation or an example from the slides.`;
+      } else if (sCount > 6) {
+        lenMsg = `Your answer has ${sCount} sentences (${wCount} words) — slightly over the 4–6 sentence target. Try tightening repetitive phrases so it stays crisp.`;
+      } else {
+        lenMsg = `Great length! Your answer has ${sCount} sentences (${wCount} words), right inside the 4–6 sentence FTU target.`;
+      }
+      document.getElementById('sa-length-feedback').textContent = lenMsg;
+
+      if (missingLabels.length > 0) {
+        tipEl.textContent = `Suggested revision: Try adding these missing idea(s) to make your answer complete — ${missingLabels.join('; ')}. Then compare with the model answer below.`;
+      } else if (sCount < 4) {
+        tipEl.textContent = 'Suggested revision: You hit the key concepts! Develop your points into 4–6 full sentences by adding a brief real-world example.';
+      } else {
+        tipEl.textContent = 'Strong draft! Compare your phrasing and key-term precision with the model answer below to polish your final exam response.';
+      }
+
+      fbEl.classList.remove('hidden');
+    });
+
+    document.getElementById('sa-show-model-btn').addEventListener('click', () => {
+      const item = saPool[saIndex];
+      const box = document.getElementById('sa-model-box');
+      const isHidden = box.classList.contains('hidden');
+      if (isHidden) {
+        document.getElementById('sa-model-text').textContent = item.model;
+        const mSent = countSentences(item.model);
+        const mWords = countWords(item.model);
+        document.getElementById('sa-model-meta').textContent = `${mSent} sentences • ${mWords} words`;
+        box.classList.remove('hidden');
+        document.getElementById('sa-show-model-btn').textContent = 'Hide Model Answer';
+      } else {
+        box.classList.add('hidden');
+        document.getElementById('sa-show-model-btn').textContent = 'Show Model Answer (4–6 sentences)';
+      }
+    });
+
+    document.getElementById('sa-prev-btn').addEventListener('click', () => {
+      if (saIndex > 0) { saIndex--; renderShortAnswer(); }
+    });
+
+    document.getElementById('sa-next-btn').addEventListener('click', () => {
+      if (saIndex < saPool.length - 1) { saIndex++; renderShortAnswer(); }
+    });
+
+    document.getElementById('sa-topic-filter').addEventListener('change', (e) => {
+      saFilter = e.target.value;
+      saPool = saFilter === 'stopcheck' ? SHORT_ANSWERS.filter(q => q.isStopCheck) : [...SHORT_ANSWERS];
+      saIndex = 0;
+      renderShortAnswer();
+    });
+
+    // Glossary logic
+    function renderGlossary() {
+      const q = document.getElementById('gl-search').value.toLowerCase().trim();
+      const tp = document.getElementById('gl-topic-filter').value;
+      const listEl = document.getElementById('gl-list');
+      const filtered = TERMS.filter(t => {
+        const tpOk = tp === 'all' || t.topic === tp;
+        const qOk = !q || t.term.toLowerCase().includes(q) || t.def.toLowerCase().includes(q) || t.vi.toLowerCase().includes(q);
+        return tpOk && qOk;
+      });
+      listEl.innerHTML = filtered.map(t => `
+        <div class="bg-white rounded-xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between gap-2">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <h3 class="text-base font-bold text-slate-900">${t.term}</h3>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-600">${t.topic}</span>
+            </div>
+            <p class="text-sm text-slate-700 leading-relaxed">${t.def}</p>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+            <span class="italic truncate max-w-[70%]">Ex: ${t.example}</span>
+            <span class="font-medium text-indigo-700">${t.vi}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('gl-search').addEventListener('input', renderGlossary);
+    document.getElementById('gl-topic-filter').addEventListener('change', renderGlossary);
+
+    // Init
+    updateStats();
+    rebuildDeck();
+    renderGapFill();
+    renderGlossary();
+    renderShortAnswer();
+  </script>
+</body>
+</html>
